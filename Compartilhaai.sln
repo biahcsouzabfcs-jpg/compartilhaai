@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D2AD9829-FFEE-454C-866B-4D272730255E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Compartilhaai.Api", "src\Compartilhaai.Api\Compartilhaai.Api.csproj", "{664BB796-22B6-4386-B5E0-00562ED9E944}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{B33F49D8-32BF-4BA4-AD9E-7FAA7CF50CEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Compartilhaai.Tests", "tests\Compartilhaai.Tests\Compartilhaai.Tests.csproj", "{2F62F0B0-8272-4332-8073-3FBFD211B8E7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{664BB796-22B6-4386-B5E0-00562ED9E944}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{664BB796-22B6-4386-B5E0-00562ED9E944}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{664BB796-22B6-4386-B5E0-00562ED9E944}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{664BB796-22B6-4386-B5E0-00562ED9E944}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F62F0B0-8272-4332-8073-3FBFD211B8E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F62F0B0-8272-4332-8073-3FBFD211B8E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F62F0B0-8272-4332-8073-3FBFD211B8E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F62F0B0-8272-4332-8073-3FBFD211B8E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{664BB796-22B6-4386-B5E0-00562ED9E944} = {D2AD9829-FFEE-454C-866B-4D272730255E}
+		{2F62F0B0-8272-4332-8073-3FBFD211B8E7} = {B33F49D8-32BF-4BA4-AD9E-7FAA7CF50CEE}
+	EndGlobalSection
+EndGlobal

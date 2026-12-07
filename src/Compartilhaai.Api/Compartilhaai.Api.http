@@ -1,0 +1,6 @@
+@Compartilhaai.Api_HostAddress = http://localhost:5053
+
+GET {{Compartilhaai.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
